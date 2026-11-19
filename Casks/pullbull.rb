@@ -1,6 +1,6 @@
 cask "pullbull" do
-  version "1.14.2"
-  sha256 "a21d65e77e236dd376ee091190f388990c6d43c6b2dbc1172ad9c90d65aa2076"
+  version "1.15.0"
+  sha256 "1c2a589bb9d90ad219e91a2a01f5613451623394fbdb491cd611f14d0236d81b"
 
   url "https://github.com/rustycamper/pullbull/releases/download/v#{version}/PullBull-#{version}-brew.zip"
   name "PullBull"
